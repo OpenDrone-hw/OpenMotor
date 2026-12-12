@@ -8,14 +8,14 @@ OpenMotor is an OEM motor: an existing motor platform from an OEM motor maker wi
 
 ## Variants
 
-Specs are the figures on the [storefront page](https://opendrone.be/products/openmotor). They are the maker's figures, not OpenDrone measurements. "Not yet measured" means the storefront gives no value.
+Specs are the figures on the [storefront page](https://opendrone.be/products/openmotor). They are the maker's figures, not OpenDrone measurements. "Not given" means the storefront gives no value.
 
 | Frame | Stator | Cells | KV | Config | Shaft | Mount | Weight | Max current | Max power |
 |---|---|---|---|---|---|---|---|---|---|
 | OpenFrame 3" | 1604 | 6S | 2850 | 12N14P | 1.5 mm | 9 x 9 mm, M2 | 11.6 g | 15.8 A | 395 W |
-| OpenFrame 3" | 1604 | 4S | 3800 | not yet measured | not yet measured | not yet measured | not yet measured | not yet measured | not yet measured |
-| OpenFrame 5" | 2306 | 6S | 1950 | not yet measured | not yet measured | not yet measured | not yet measured | not yet measured | not yet measured |
-| OpenFrame 5" | 2306 | 4S | 2550 | not yet measured | not yet measured | not yet measured | not yet measured | not yet measured | not yet measured |
+| OpenFrame 3" | 1604 | 4S | 3800 | not given | not given | not given | not given | not given | not given |
+| OpenFrame 5" | 2306 | 6S | 1950 | not given | not given | not given | not given | not given | not given |
+| OpenFrame 5" | 2306 | 4S | 2550 | not given | not given | not given | not given | not given | not given |
 
 The bell carries the OpenDrone logo and the gold and green anodising. Box contents per variant are on the storefront page.
 
@@ -23,10 +23,8 @@ The bell carries the OpenDrone logo and the gold and green anodising. Box conten
 
 | | |
 |---|---|
-| Sale | Preorder on [opendrone.be/products/openmotor](https://opendrone.be/products/openmotor) |
 | Shipping | Dates and conditions: the storefront product page, which is the only place they are kept current |
-| Bench results | None yet. The first results come from the sample run. |
-| Incoming QC | Draft procedure in [`qc/`](qc/README.md), not yet used on a delivery |
+| Incoming QC | Procedure in [`qc/`](qc/README.md) |
 | Bell drawing | Not in this repository |
 
 ## What this repository holds
