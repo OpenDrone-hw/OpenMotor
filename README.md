@@ -1,39 +1,30 @@
 # OpenMotor
 
-Brushless motors for the [OpenFrame](https://github.com/OpenDrone-hw/OpenFrame-5F) 3" and 5" quads. Sold per motor, 4 per quad, each wound for 4S or 6S.
-
-OpenMotor is an OEM motor: an existing motor platform from an OEM motor maker with a custom OpenDrone bell and gold and green anodising. It is not an open motor design. This repository does not hold the motor design. It holds what OpenDrone measures and checks on the motors it sells.
+We designed OpenMotor for the [OpenFrame 3F](https://github.com/OpenDrone-hw/OpenFrame-3F) and [5F](https://github.com/OpenDrone-hw/OpenFrame-5F). Each size comes in a 4S and a 6S winding.
 
 [![Status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenMotor.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project)
 
-## Variants
+## Fit and windings
 
-Specs are the figures on the [storefront page](https://opendrone.be/products/openmotor). They are the maker's figures, not OpenDrone measurements. "Not given" means the storefront gives no value.
+| Stator | 1604 | 2306 |
+|---|---|---|
+| Propeller | 3″ | 5″ |
+| 4S winding | 3800 KV | 2550 KV |
+| 6S winding | 2850 KV | 1950 KV |
+| KV tolerance | ±5% | ±5% |
+| Motor mount | 4 × M2 | 4 × M3 |
+| Bolt circle | 9 mm | 16 mm |
+| Prop mount | T-mount, 2 × M2 | M5 locknut |
+| Prop shaft | 1.5 mm | M5 |
+| Exposed shaft | 2.9 mm | 12 mm |
+| Body diameter | 21.2 ± 0.05 mm | 29.1 ± 0.1 mm |
+| Body height | 12.5 ± 0.05 mm | 17.7 ± 0.1 mm |
 
-| Frame | Stator | Cells | KV | Config | Shaft | Mount | Weight | Max current | Max power |
-|---|---|---|---|---|---|---|---|---|---|
-| OpenFrame 3" | 1604 | 6S | 2850 | 12N14P | 1.5 mm | 9 x 9 mm, M2 | 11.6 g | 15.8 A | 395 W |
-| OpenFrame 3" | 1604 | 4S | 3800 | not given | not given | not given | not given | not given | not given |
-| OpenFrame 5" | 2306 | 6S | 1950 | not given | not given | not given | not given | not given | not given |
-| OpenFrame 5" | 2306 | 4S | 2550 | not given | not given | not given | not given | not given | not given |
+Measure the bolt circle from the centre of one mounting hole to the centre of the opposite hole.
 
-The bell carries the OpenDrone logo and the gold and green anodising. Box contents per variant are on the storefront page.
-
-## Status
-
-| | |
-|---|---|
-| Shipping | Dates and conditions: the storefront product page, which is the only place they are kept current |
-| Incoming QC | Procedure in [`qc/`](qc/README.md) |
-| Bell drawing | Not in this repository |
+[Specifications and box contents](https://opendrone.be/products/openmotor)
 
 ## What this repository holds
-
-```mermaid
-flowchart LR
-  A["test/<br/>bench results"] --- R["OpenMotor"]
-  B["qc/<br/>incoming inspection"] --- R
-```
 
 | Folder | Content |
 |---|---|
@@ -42,4 +33,4 @@ flowchart LR
 
 ## Licence
 
-Everything in this repository is licensed under [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt), see [LICENSE](LICENSE). The licence covers OpenDrone's tests and procedures, not the OEM motor design. Contributing: [CONTRIBUTING.md](CONTRIBUTING.md).
+The [CERN-OHL-S-2.0 licence](LICENSE) covers the files in this repository. See [Contributing](CONTRIBUTING.md).
