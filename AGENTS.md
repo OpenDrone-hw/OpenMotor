@@ -3,8 +3,6 @@
 OpenDrone brushless motors for OpenFrame 3F and 5F. This repository holds the
 specifications, bench results and incoming inspection procedure.
 
-Incutec team agents: read `~/Incutec/AGENTS.md` (or `$INCUTEC_WORKSPACE/AGENTS.md`) first.
-
 | | |
 |---|---|
 | Status | See the `status-*` topic on the repo. Never written here. |
