@@ -24,6 +24,15 @@ Measure the bolt circle from the centre of one mounting hole to the centre of th
 
 [Specifications and box contents](https://opendrone.be/products/openmotor)
 
+## Design files
+
+The motors are in the public OpenDrone document on Onshape, in the same assemblies as the frames. Anyone can open it.
+
+| Motor | Assembly |
+|---|---|
+| 1604 | [OpenDrone-3](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/w/0fcddf153f58a0417231386c/e/fce8fc1bdf426e13532126f3) |
+| 2306 | [OpenDrone-5](https://cad.onshape.com/documents/78e093d02798373a79bc68d0/w/c0ca752de47c1227bb727503/e/fce8fc1bdf426e13532126f3) |
+
 ## What this repository holds
 
 | Folder | Content |
