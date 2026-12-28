@@ -5,11 +5,8 @@ specifications, bench results and incoming inspection procedure.
 
 | | |
 |---|---|
-| Status | See the `status-*` topic on the repo. Never written here. |
 | Validate | None. Documentation only. |
 | License | CERN-OHL-S-2.0 |
 
-- Specs in the README come from `OpenDrone/web/content/products/openmotor.json`. Change them there first, then here.
-- Sourcing (suppliers, prices, quotes, RFQs, contacts) is handled by Incutec and never lives in OpenDrone repositories.
-- A QC verdict or a measured value is written only from a real record. Never invent a result.
+- The README is the source; the product page follows by hand.
 - Contribution process: [CONTRIBUTING.md](CONTRIBUTING.md).
