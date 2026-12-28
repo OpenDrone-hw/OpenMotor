@@ -37,8 +37,8 @@ The motors are in the public OpenDrone document on Onshape, in the same assembli
 
 | Folder | Content |
 |---|---|
-| [`test/`](test/README.md) | Bench results per variant and serial, and the file format |
-| [`qc/`](qc/README.md) | Incoming inspection procedure and record sheet |
+| [`test/`](test/README.md) | Test results |
+| [`qc/`](qc/README.md) | Checks on arrival |
 
 ## Licence
 
