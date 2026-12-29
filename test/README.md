@@ -1,3 +1,3 @@
 # Test results
 
-Results come here. Until then: [opendrone.be/testing](https://opendrone.be/testing).
+See [opendrone.be/testing](https://opendrone.be/testing).
